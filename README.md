@@ -11,6 +11,10 @@ Mahasiswa Teknik Sipil Universitas Jambi dengan minat utama geoteknik. Saya memb
 
 **Karya terbaru:** [Rumah sakit 6 lantai di tanah lunak tepi sungai](https://geosr-lab.github.io/portofolio/karya/rs-batanghari/index.html) (studi kasus perencanaan terpadu, data simulasi: tanah, struktur, pondasi, BIM, RAB, jadwal). Semua berkas terbuka di [repositori GitHub](https://github.com/defsayurinda/studi-kasus-rs-batanghari-publik).
 
+<a href="https://defsayurinda.github.io/bim-studio/"><img alt="BIM Studio: rumah sakit 6 lantai diurai per lantai, jalur MEP terlihat di tiap lantai" src="https://defsayurinda.github.io/bim-studio/bagikan.jpg" width="720"></a>
+
+**[BIM Studio](https://defsayurinda.github.io/bim-studio/)**: rumah sakit yang sama di browser. Struktur, arsitektur, dan MEP bisa diputar, diukur, dipotong, dan dimasuki, lengkap dengan jadwal 4D, biaya 5D, gambar, dan koordinasi clash. Semua web saya ada di [halaman utama](https://defsayurinda.github.io/defsa-pusat/).
+
 Klik judul di bawah untuk membuka daftarnya.
 
 <details>
